@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 120" width="480" height="120" role="img" aria-label="VesselFlow Logo">
+  <defs>
+    
+    <linearGradient id="magma-lumen" x1="15%" y1="90%" x2="85%" y2="15%">
+      <stop offset="0%" stop-color="#3b0f70" />
+      <stop offset="45%" stop-color="#8c2981" />
+      <stop offset="78%" stop-color="#de4968" />
+      <stop offset="100%" stop-color="#fe9f6d" />
+    </linearGradient>
+    <radialGradient id="sac-glow" cx="32" cy="52" r="18" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fcfdbf" stop-opacity="0.95" />
+      <stop offset="45%" stop-color="#fb8861" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#b73779" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="magma-text" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#b73779" />
+      <stop offset="100%" stop-color="#fb8861" />
+    </linearGradient>
+    <linearGradient id="hex-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#de4968" />
+      <stop offset="100%" stop-color="#51127c" />
+    </linearGradient>
+    <clipPath id="hex-clip">
+      <path d="M 55 11 Q 60 8 65 11 L 100 31 Q 105 34 105 40 L 105 80 Q 105 86 100 89 L 65 109 Q 60 112 55 109 L 20 89 Q 15 86 15 80 L 15 40 Q 15 34 20 31 Z" />
+    </clipPath>
+  </defs>
+
+  
+  <g>
+    <path d="M 55 11 Q 60 8 65 11 L 100 31 Q 105 34 105 40 L 105 80 Q 105 86 100 89 L 65 109 Q 60 112 55 109 L 20 89 Q 15 86 15 80 L 15 40 Q 15 34 20 31 Z" fill="#141124" stroke="url(#hex-border)" stroke-width="2.2" />
+
+    
+    <g clip-path="url(#hex-clip)" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1">
+      <line x1="15" y1="35" x2="105" y2="35" />
+      <line x1="15" y1="55" x2="105" y2="55" />
+      <line x1="15" y1="75" x2="105" y2="75" />
+      <line x1="15" y1="95" x2="105" y2="95" />
+      <line x1="35" y1="8" x2="35" y2="112" />
+      <line x1="55" y1="8" x2="55" y2="112" />
+      <line x1="75" y1="8" x2="75" y2="112" />
+      <line x1="95" y1="8" x2="95" y2="112" />
+    </g>
+
+    
+    <g clip-path="url(#hex-clip)">
+      <path d="M 27 92
+               C 33 78, 37 70, 39 63
+               C 23 62, 21 44, 38 42
+               C 44 41, 51 32, 58 22
+               L 70 26
+               C 64 36, 60 44, 59 50
+               C 68 48, 80 46, 92 43
+               L 94 51
+               C 82 54, 70 58, 58 63
+               C 52 73, 46 83, 41 96 Z" fill="url(#magma-lumen)" fill-opacity="0.72" stroke="#fe9f6d" stroke-width="1.5" stroke-linejoin="round" />
+
+      
+      <circle cx="33" cy="52" r="14" fill="url(#sac-glow)" />
+
+      
+      <path d="M 35 90 C 44 72, 51 54, 63 26" fill="none" stroke="#fcfdbf" stroke-opacity="0.5" stroke-width="1.2" stroke-linecap="round" />
+      <path d="M 38 86 C 47 70, 56 58, 89 47" fill="none" stroke="#fe9f6d" stroke-opacity="0.55" stroke-width="1.1" stroke-linecap="round" />
+      
+      <path d="M 36 57 C 28 55, 28 47, 36 47" fill="none" stroke="#fcfdbf" stroke-opacity="0.65" stroke-width="1" stroke-dasharray="2.5 2" />
+
+      
+      <polygon points="0,-5.5 2.4,4.5 0,2.5 -2.4,4.5" fill="#fe9f6d" transform="translate(42, 76) rotate(24)" />
+      <polygon points="0,-6 2.6,5 0,2.8 -2.6,5" fill="#fcfdbf" transform="translate(52, 54) rotate(23)" />
+      <polygon points="0,-5.5 2.4,4.5 0,2.5 -2.4,4.5" fill="#fcfdbf" transform="translate(60, 35) rotate(24)" />
+      <polygon points="0,-5 2.2,4 0,2.2 -2.2,4" fill="#fe9f6d" transform="translate(77, 50) rotate(73)" />
+    </g>
+  </g>
+
+  
+  <text x="128" y="64" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.8">
+    <tspan fill="#141124">Vessel</tspan><tspan fill="url(#magma-text)">Flow</tspan>
+  </text>
+  <text x="130" y="88" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.8" fill="#525266">
+    ANEURYSM GROWTH · HEX MESH · CFD
+  </text>
+</svg>
