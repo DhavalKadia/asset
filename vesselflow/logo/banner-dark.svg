@@ -1,69 +1,101 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 120" width="480" height="120" role="img" aria-label="VesselFlow Logo">
   <defs>
-    <linearGradient id="magma-lumen-d" x1="15%" y1="90%" x2="85%" y2="15%">
-      <stop offset="0%" stop-color="#3b0f70" />
-      <stop offset="45%" stop-color="#8c2981" />
-      <stop offset="78%" stop-color="#de4968" />
-      <stop offset="100%" stop-color="#fe9f6d" />
+    <linearGradient id="hex-bg-d" x1="20" y1="10" x2="100" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#241317" />
+      <stop offset="100%" stop-color="#12090b" />
     </linearGradient>
-    <radialGradient id="sac-glow-d" cx="32" cy="52" r="18" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#fcfdbf" stop-opacity="0.95" />
-      <stop offset="45%" stop-color="#fb8861" stop-opacity="0.85" />
-      <stop offset="100%" stop-color="#b73779" stop-opacity="0" />
-    </radialGradient>
-    <linearGradient id="magma-text-d" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#de4968" />
-      <stop offset="100%" stop-color="#fe9f6d" />
+    <linearGradient id="hex-border-d" x1="15" y1="10" x2="105" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ff7d91" />
+      <stop offset="55%" stop-color="#de233d" />
+      <stop offset="100%" stop-color="#7a0c1d" />
     </linearGradient>
-    <linearGradient id="hex-border-d" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#fe9f6d" />
-      <stop offset="100%" stop-color="#8c2981" />
+    <linearGradient id="lumen-fill-d" x1="28" y1="84" x2="88" y2="34" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6e0918" />
+      <stop offset="40%" stop-color="#b81228" />
+      <stop offset="75%" stop-color="#de233d" />
+      <stop offset="100%" stop-color="#f2556b" />
+    </linearGradient>
+    <linearGradient id="lumen-rim-d" x1="28" y1="84" x2="88" y2="34" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#b53347" />
+      <stop offset="50%" stop-color="#fa7588" />
+      <stop offset="100%" stop-color="#ffb5c0" />
+    </linearGradient>
+    <linearGradient id="word-grad-d" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c8142e" />
+      <stop offset="100%" stop-color="#f04860" />
     </linearGradient>
     <clipPath id="hex-clip-d">
       <path d="M 55 11 Q 60 8 65 11 L 100 31 Q 105 34 105 40 L 105 80 Q 105 86 100 89 L 65 109 Q 60 112 55 109 L 20 89 Q 15 86 15 80 L 15 40 Q 15 34 20 31 Z" />
     </clipPath>
   </defs>
 
+  
   <g>
-    <path d="M 55 11 Q 60 8 65 11 L 100 31 Q 105 34 105 40 L 105 80 Q 105 86 100 89 L 65 109 Q 60 112 55 109 L 20 89 Q 15 86 15 80 L 15 40 Q 15 34 20 31 Z" fill="#141124" stroke="url(#hex-border-d)" stroke-width="2.2" />
+    <path d="M 55 11 Q 60 8 65 11 L 100 31 Q 105 34 105 40 L 105 80 Q 105 86 100 89 L 65 109 Q 60 112 55 109 L 20 89 Q 15 86 15 80 L 15 40 Q 15 34 20 31 Z" fill="url(#hex-bg-d)" stroke="url(#hex-border-d)" stroke-width="2.1" />
+    <path d="M 55.6 14.2 Q 60 11.7 64.4 14.2 L 97.2 33.1 Q 101.5 35.6 101.5 40.6 L 101.5 79.4 Q 101.5 84.4 97.2 86.9 L 64.4 105.8 Q 60 108.3 55.6 105.8 L 22.8 86.9 Q 18.5 84.4 18.5 79.4 L 18.5 40.6 Q 18.5 35.6 22.8 33.1 Z" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="0.9" />
 
-    <g clip-path="url(#hex-clip-d)" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1">
-      <line x1="15" y1="35" x2="105" y2="35" />
-      <line x1="15" y1="55" x2="105" y2="55" />
-      <line x1="15" y1="75" x2="105" y2="75" />
-      <line x1="15" y1="95" x2="105" y2="95" />
-      <line x1="35" y1="8" x2="35" y2="112" />
-      <line x1="55" y1="8" x2="55" y2="112" />
-      <line x1="75" y1="8" x2="75" y2="112" />
-      <line x1="95" y1="8" x2="95" y2="112" />
+    
+    <g clip-path="url(#hex-clip-d)" stroke="#ffc4cd" stroke-opacity="0.07" stroke-width="0.8">
+      <line x1="15" y1="36" x2="105" y2="88" />
+      <line x1="15" y1="60" x2="105" y2="112" />
+      <line x1="15" y1="12" x2="105" y2="64" />
+      <line x1="15" y1="84" x2="105" y2="32" />
+      <line x1="15" y1="60" x2="105" y2="8" />
+      <line x1="15" y1="108" x2="105" y2="56" />
     </g>
 
-    <g clip-path="url(#hex-clip-d)">
-      <path d="M 27 92
-               C 33 78, 37 70, 39 63
-               C 23 62, 21 44, 38 42
-               C 44 41, 51 32, 58 22
-               L 70 26
-               C 64 36, 60 44, 59 50
-               C 68 48, 80 46, 92 43
-               L 94 51
-               C 82 54, 70 58, 58 63
-               C 52 73, 46 83, 41 96 Z" fill="url(#magma-lumen-d)" fill-opacity="0.72" stroke="#fe9f6d" stroke-width="1.5" stroke-linejoin="round" />
-      <circle cx="33" cy="52" r="14" fill="url(#sac-glow-d)" />
-      <path d="M 35 90 C 44 72, 51 54, 63 26" fill="none" stroke="#fcfdbf" stroke-opacity="0.5" stroke-width="1.2" stroke-linecap="round" />
-      <path d="M 38 86 C 47 70, 56 58, 89 47" fill="none" stroke="#fe9f6d" stroke-opacity="0.55" stroke-width="1.1" stroke-linecap="round" />
-      <path d="M 36 57 C 28 55, 28 47, 36 47" fill="none" stroke="#fcfdbf" stroke-opacity="0.65" stroke-width="1" stroke-dasharray="2.5 2" />
-      <polygon points="0,-5.5 2.4,4.5 0,2.5 -2.4,4.5" fill="#fe9f6d" transform="translate(42, 76) rotate(24)" />
-      <polygon points="0,-6 2.6,5 0,2.8 -2.6,5" fill="#fcfdbf" transform="translate(52, 54) rotate(23)" />
-      <polygon points="0,-5.5 2.4,4.5 0,2.5 -2.4,4.5" fill="#fcfdbf" transform="translate(60, 35) rotate(24)" />
-      <polygon points="0,-5 2.2,4 0,2.2 -2.2,4" fill="#fe9f6d" transform="translate(77, 50) rotate(73)" />
+    
+    <g>
+      
+      <g fill="none" stroke="url(#lumen-rim-d)" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M 38.0 67.5 C 35.0 68.0, 33.5 65.5, 30.0 66.0 C 26.2 66.6, 25.5 72.5, 28.4 75.0 C 31.0 77.3, 35.0 75.2, 39.2 73.5 Z" fill="url(#lumen-rim-d)" stroke="none" />
+        <path d="M 45.5 42.5 C 42.5 34.5, 32.0 35.0, 32.5 44.5 C 33.5 60.5, 41.5 81.5, 47.5 81.5 C 53.5 81.5, 57.5 58.5, 62.5 40.5" stroke-width="10.8" />
+        <path d="M 62.5 40.5 C 64.5 34.5, 74.5 37.5, 87.5 40.5" stroke-width="9.0" />
+        <path d="M 57.9 58.4 Q 69.5 56.5, 83.5 58.8" stroke-width="8.0" />
+        <path d="M 72.2 37.3 Q 79.5 39.8, 85.8 46.8" stroke-width="6.2" />
+      </g>
+
+      
+      <g fill="none" stroke="url(#lumen-fill-d)" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M 39.0 68.6 C 35.3 69.0, 33.5 66.9, 30.3 67.3 C 27.5 67.7, 26.9 72.0, 29.1 74.0 C 31.3 75.8, 34.8 74.1, 39.8 72.5 Z" fill="url(#lumen-fill-d)" stroke="none" />
+        <path d="M 45.5 42.5 C 42.5 34.5, 32.0 35.0, 32.5 44.5 C 33.5 60.5, 41.5 81.5, 47.5 81.5 C 53.5 81.5, 57.5 58.5, 62.5 40.5" stroke-width="8.2" />
+        <path d="M 62.5 40.5 C 64.5 34.5, 74.5 37.5, 87.5 40.5" stroke-width="6.6" />
+        <path d="M 57.9 58.4 Q 69.5 56.5, 83.5 58.8" stroke-width="5.6" />
+        <path d="M 72.2 37.3 Q 79.5 39.8, 85.8 46.8" stroke-width="4.0" />
+      </g>
+
+      
+      <g fill="none" stroke="#ff8093" stroke-opacity="0.22" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M 45.5 42.5 C 42.5 34.5, 32.0 35.0, 32.5 44.5 C 33.5 60.5, 41.5 81.5, 47.5 81.5 C 53.5 81.5, 57.5 58.5, 62.5 40.5" stroke-width="3.8" />
+        <path d="M 62.5 40.5 C 64.5 34.5, 74.5 37.5, 87.5 40.5" stroke-width="3.0" />
+        <path d="M 57.9 58.4 Q 69.5 56.5, 83.5 58.8" stroke-width="2.5" />
+      </g>
+
+      
+      <g fill="none" stroke="#ffe0e5" stroke-opacity="0.65" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M 45.5 42.5 C 42.5 34.5, 32.0 35.0, 32.5 44.5 C 33.5 60.5, 41.5 81.5, 47.5 81.5 C 53.5 81.5, 57.5 58.5, 62.5 40.5 C 64.5 34.5, 74.5 37.5, 87.5 40.5" stroke-width="1.1" />
+        <path d="M 57.9 58.4 Q 69.5 56.5, 83.5 58.8" stroke-width="1.0" />
+        <path d="M 72.2 37.3 Q 79.5 39.8, 85.8 46.8" stroke-width="0.9" />
+        <path d="M 33.3 72.7 C 29.1 73.5, 28.4 68.9, 32.3 68.7" stroke-opacity="0.58" stroke-width="0.9" stroke-dasharray="2 1.8" />
+      </g>
+
+      
+      <g fill="#fff5f6">
+        <polygon points="0,-4.2 2.3,3.2 0,1.4 -2.3,3.2" transform="translate(35.04, 59.54) rotate(165.2)" />
+        <polygon points="0,-4.2 2.3,3.2 0,1.4 -2.3,3.2" transform="translate(55.38, 67.75) rotate(16.5)" />
+        <polygon points="0,-3.8 2.1,2.9 0,1.3 -2.1,2.9" transform="translate(69.60, 37.05) rotate(91.9)" />
+        <polygon points="0,-3.6 2.0,2.8 0,1.2 -2.0,2.8" transform="translate(69.59, 57.54) rotate(90.5)" />
+        <polygon points="0,-3.0 1.7,2.4 0,1.0 -1.7,2.4" transform="translate(79.92, 41.41) rotate(126.4)" />
+      </g>
     </g>
   </g>
 
-  <text x="128" y="64" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.8">
-    <tspan fill="#f8fafc">Vessel</tspan><tspan fill="url(#magma-text-d)">Flow</tspan>
+  
+  <text x="126" y="63" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="45" font-weight="800" letter-spacing="-1.0">
+    <tspan fill="#faf5f6">Vessel</tspan><tspan fill="url(#word-grad-d)">Flow</tspan>
   </text>
-  <text x="130" y="88" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.8" fill="#94a3b8">
-    ANEURYSM GROWTH · HEX MESH · CFD
+  <rect x="128" y="74" width="28" height="2.4" rx="1.2" fill="url(#word-grad-d)" />
+  <text x="164" y="80" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" font-weight="600" letter-spacing="1.7" fill="#b09ea3">
+    VASCULAR MODELING · CFD
   </text>
 </svg>
